@@ -1,0 +1,7 @@
+F:\TP\TP\bin\Debug\TP.exe.config
+F:\TP\TP\bin\Debug\TP.exe
+F:\TP\TP\bin\Debug\TP.pdb
+F:\TP\TP\obj\Debug\TP.csproj.AssemblyReference.cache
+F:\TP\TP\obj\Debug\TP.csproj.CoreCompileInputs.cache
+F:\TP\TP\obj\Debug\TP.exe
+F:\TP\TP\obj\Debug\TP.pdb
